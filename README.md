@@ -45,6 +45,12 @@ Após configurar sua rede, você pode proceder com o deploy e a inicialização 
 
  Rode o seguinte comando para realizar o deploy dos contratos e inicializá-los na rede:
 
+### Para fazer Deploy do NodeHealthMonitor:
+```shell
+npx hardhat ignition deploy ./ignition/modules/NodeHealthMonitor.ts --network local
+```
+
+### Para fazer Deploy do ERC721:
 ```shell
 npx hardhat ignition deploy ./ignition/modules/NodeHealthMonitor.ts --network local
 ```

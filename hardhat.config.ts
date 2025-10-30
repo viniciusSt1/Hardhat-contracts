@@ -8,7 +8,7 @@ const config: HardhatUserConfig = {
     {
       url: `http://127.0.0.1:8545`, // COLOQUE O IP E PORTA DE SUA REDE
       chainId: 381660001,
-      accounts: ['0x17d03fd2be867379ac6cfa30d1d9fb4662fe52bc833f7bc49c24400ffe2ea6a8'] // SUA CHAVE PRIVADA
+      accounts: ['0x8f2a55949038a9610f50fb23b5883af3b4ecb3c3bb792cbcefbd1542c692be63'] // SUA CHAVE PRIVADA
     }
   }
 

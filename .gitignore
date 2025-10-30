@@ -6,7 +6,7 @@ node_modules
 /artifacts
 
 ignition/deployments
-
+enderecos.txt
 
 
 # solidity-coverage files
