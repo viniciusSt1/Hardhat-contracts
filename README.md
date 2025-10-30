@@ -1,13 +1,8 @@
-
-# Node Health Monitor — Deploy e Monitoramento de Nós em Blockchain
-Este projeto fornece uma estrutura para monitorar a saúde de nós em uma rede blockchain usando contratos inteligentes. Ele inclui um contrato principal chamado NodeHealthMonitor, que permite o registro descentralizado do status de operação de nós por diferentes participantes da rede.
-
 ## Requisitos
 
 - Node.js v16+
 - Hardhat
 - npm
-
 
 Antes de iniciar o deploy, certifique-se de configurar o arquivo hardhat.config.ts com os dados corretos da sua rede:
 ```
@@ -25,22 +20,6 @@ npm install
 npx hardhat compile
 ```
 
-# Deploy e Inicializaçao de contratos 
-Após configurar sua rede, você pode proceder com o deploy e a inicialização dos contratos. Aqui está uma breve descrição do contrato e o processo de inicialização:
- ## Node Health Monitor
- Esse contrato permite que nós da rede relatem seu status atual, incluindo:
-* severity: severidade do status (0 = OK, 1 = Warning, 2 = Critical)
-* statusHash: hash representando um resumo das métricas (para preservar privacidade)
-* optionalDetails: informações adicionais opcionais (obrigatórias em casos críticos)
-
-- ### reportStatus:
-  Registra um novo status para o nó.
-- ### getLatestStatus
-  Retorna o relatório de status mais recente de um nó.
-- ### Eventos:
-  * StatusReported: Emitido sempre que um status for registrado.
-  * CriticalAlert: Emitido somente em casos críticos, com detalhes adicionais.
-
 ## Executando o Deploy e Inicialização
 
  Rode o seguinte comando para realizar o deploy dos contratos e inicializá-los na rede:
@@ -50,10 +29,12 @@ Após configurar sua rede, você pode proceder com o deploy e a inicialização 
 npx hardhat ignition deploy ./ignition/modules/NodeHealthMonitor.ts --network local
 ```
 
-### Para fazer Deploy do ERC721:
+### Para fazer Deploy do Simple:
 ```shell
-npx hardhat ignition deploy ./ignition/modules/NodeHealthMonitor.ts --network local
+npx hardhat ignition deploy ./ignition/modules/Simple.ts --network local
 ```
+
+-> Implementar ERC721 correto para deploy e teste
 
 ## Endereços dos Contratos
 

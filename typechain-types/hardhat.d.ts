@@ -65,6 +65,10 @@ declare module "hardhat/types/runtime" {
       name: "NodeHealthMonitor",
       signerOrOptions?: ethers.Signer | FactoryOptions
     ): Promise<Contracts.NodeHealthMonitor__factory>;
+    getContractFactory(
+      name: "Simple",
+      signerOrOptions?: ethers.Signer | FactoryOptions
+    ): Promise<Contracts.Simple__factory>;
 
     getContractAt(
       name: "IERC1155Errors",
@@ -131,6 +135,11 @@ declare module "hardhat/types/runtime" {
       address: string | ethers.Addressable,
       signer?: ethers.Signer
     ): Promise<Contracts.NodeHealthMonitor>;
+    getContractAt(
+      name: "Simple",
+      address: string | ethers.Addressable,
+      signer?: ethers.Signer
+    ): Promise<Contracts.Simple>;
 
     deployContract(
       name: "IERC1155Errors",
@@ -184,6 +193,10 @@ declare module "hardhat/types/runtime" {
       name: "NodeHealthMonitor",
       signerOrOptions?: ethers.Signer | DeployContractOptions
     ): Promise<Contracts.NodeHealthMonitor>;
+    deployContract(
+      name: "Simple",
+      signerOrOptions?: ethers.Signer | DeployContractOptions
+    ): Promise<Contracts.Simple>;
 
     deployContract(
       name: "IERC1155Errors",
@@ -250,6 +263,11 @@ declare module "hardhat/types/runtime" {
       args: any[],
       signerOrOptions?: ethers.Signer | DeployContractOptions
     ): Promise<Contracts.NodeHealthMonitor>;
+    deployContract(
+      name: "Simple",
+      args: any[],
+      signerOrOptions?: ethers.Signer | DeployContractOptions
+    ): Promise<Contracts.Simple>;
 
     // default types
     getContractFactory(
